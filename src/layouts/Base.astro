@@ -1,0 +1,47 @@
+---
+import '../styles/global.css'
+import Logo from '../components/Logo.astro'
+import shop from '../data/shop.json'
+
+const { title = shop.name } = Astro.props
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={shop.claim} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="/" aria-label={shop.name}>
+        <Logo size={38} tile />
+        <span>{shop.name}</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#method">How we bake</a>
+        <a href="#franz">Franzbrötchen</a>
+        <a href="#bakes">Bakes</a>
+        <a href="#year">Year</a>
+      </nav>
+    </header>
+    <slot />
+    <footer class="foot">
+      <div class="foot-in">
+        <Logo size={44} tile />
+        <p class="foot-claim">{shop.claim}</p>
+        <p class="mono">{shop.address.street}, {shop.address.city} · baking since {shop.since}</p>
+        <p class="mono dim">A demo bakery. Everything here is made up, except the pretzel.</p>
+      </div>
+    </footer>
+  </body>
+</html>

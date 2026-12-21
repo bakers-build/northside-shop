@@ -1,0 +1,224 @@
+{
+  "name": "Northside Bakery",
+  "claim": "Fresh bread, every morning.",
+  "address": {
+    "street": "12 Mill Lane",
+    "city": "Northside"
+  },
+  "phone": "+49 30 5550 0142",
+  "email": "hello@northside-bakery.example",
+  "since": 1987,
+  "products": [
+    {
+      "name": "Laugenbrezel",
+      "en": "Lye pretzel",
+      "note": "Our logo, but edible. Lye-bathed, coarse salt, a soft belly and crisp arms.",
+      "price": 1.8,
+      "tag": "Icon",
+      "cat": "bread",
+      "tone": "butter"
+    },
+    {
+      "name": "Rundstück",
+      "en": "Hamburg round roll",
+      "note": "The Hamburg roll: a thin crackling crust, a soft inside and a very good reason for butter.",
+      "price": 0.7,
+      "tag": "Morning",
+      "cat": "bread",
+      "tone": "paper"
+    },
+    {
+      "name": "Rundstück warm",
+      "en": "Hot roll with roast pork",
+      "note": "A fresh roll with warm roast pork, crackling and gravy. Hamburg's finest lunch.",
+      "price": 4.2,
+      "tag": "Lunch",
+      "cat": "bread",
+      "tone": "rose"
+    },
+    {
+      "name": "Matjesbrötchen",
+      "en": "Herring roll",
+      "note": "Crisp roll, soft Matjes herring, onions and gherkin. The harbour on a bun.",
+      "price": 4.6,
+      "tag": "Harbour",
+      "cat": "bread",
+      "tone": "sprout"
+    },
+    {
+      "name": "Schwarzbrot",
+      "en": "Dark rye bread",
+      "note": "Dense, dark and sliced thin. Made for butter, cheese and a cold afternoon.",
+      "price": 4.8,
+      "tag": "Daily",
+      "cat": "bread",
+      "tone": "paper"
+    },
+    {
+      "name": "Franzbrötchen",
+      "en": "Cinnamon-butter roll",
+      "note": "Hamburg's own: laminated dough, cinnamon and sugar, pressed flat so the layers curl. Crisp edge, sticky heart.",
+      "price": 2.6,
+      "tag": "Classic",
+      "cat": "pastry",
+      "tone": "butter"
+    },
+    {
+      "name": "Schoko-Franzbrötchen",
+      "en": "Chocolate Franzbrötchen",
+      "note": "The same swirl with dark chocolate folded into every layer.",
+      "price": 2.9,
+      "tag": "Sweet",
+      "cat": "pastry",
+      "tone": "rose"
+    },
+    {
+      "name": "Butterkuchen",
+      "en": "Butter cake",
+      "note": "A flat yeast cake with dimples of butter, sugar and sliced almonds. Best warm.",
+      "price": 2.4,
+      "tag": "Slice",
+      "cat": "pastry",
+      "tone": "paper"
+    },
+    {
+      "name": "Berliner",
+      "en": "Jam doughnut",
+      "note": "Hamburg says Berliner, and so do we. Plum jam, sugar on everything.",
+      "price": 2.2,
+      "tag": "Seasonal",
+      "cat": "pastry",
+      "tone": "sprout"
+    },
+    {
+      "name": "Schweineohr",
+      "en": "Palmier",
+      "note": "Caramelised puff pastry in the shape of a pig's ear. Crisp, sticky, gone.",
+      "price": 2.1,
+      "tag": "Crisp",
+      "cat": "pastry",
+      "tone": "butter"
+    },
+    {
+      "name": "Rote Grütze",
+      "en": "Red berry pudding",
+      "note": "Soft, tart red berries and cold vanilla sauce in a cup. Northern summer in a spoon.",
+      "price": 3.9,
+      "tag": "Cup",
+      "cat": "cake",
+      "tone": "rose"
+    },
+    {
+      "name": "Pflaumenkuchen",
+      "en": "Plum cake",
+      "note": "Yeast dough, tight rows of plums and a snow of cinnamon sugar.",
+      "price": 3.2,
+      "tag": "Slice",
+      "cat": "cake",
+      "tone": "sprout"
+    },
+    {
+      "name": "Windbeutel",
+      "en": "Cream puff",
+      "note": "Crisp choux and a cloud of whipped cream. No restraint.",
+      "price": 3.2,
+      "tag": "Sweet",
+      "cat": "cake",
+      "tone": "butter"
+    }
+  ],
+  "steps": [
+    {
+      "n": "01",
+      "title": "Mix",
+      "who": "The dough weighs it",
+      "text": "Flour, water, salt and a spoon of last week's starter."
+    },
+    {
+      "n": "02",
+      "title": "Proof",
+      "who": "Time shapes it",
+      "text": "Thirty-six cool hours. Nobody rushes this part."
+    },
+    {
+      "n": "03",
+      "title": "Bake",
+      "who": "The oven bakes it",
+      "text": "Ovens fire at 2 a.m., steam in, crust out."
+    },
+    {
+      "n": "04",
+      "title": "Taste",
+      "who": "A baker checks it",
+      "text": "One baker looks into the oven, tears a heel, nods."
+    },
+    {
+      "n": "05",
+      "title": "Counter",
+      "who": "Ready for you",
+      "text": "Warm, labelled and gone before the street wakes up."
+    }
+  ],
+  "cats": [
+    {
+      "id": "bread",
+      "title": "Brot & Brötchen",
+      "en": "Bread and rolls"
+    },
+    {
+      "id": "pastry",
+      "title": "Gebäck",
+      "en": "Pastries"
+    },
+    {
+      "id": "cake",
+      "title": "Kuchen & Süßes",
+      "en": "Cakes and sweet things"
+    }
+  ],
+  "year": [
+    {
+      "when": "Sunday, 5 a.m.",
+      "title": "Fischmarkt",
+      "text": "The harbour market opens before sunrise. Our Matjesbrötchen are ready before the first crate."
+    },
+    {
+      "when": "May",
+      "title": "Hafengeburtstag",
+      "text": "The port has a birthday, a million people come, and every one of them wants a Rundstück warm."
+    },
+    {
+      "when": "Three times a year",
+      "title": "Hamburger Dom",
+      "text": "The Heiligengeistfeld lights up. We send over the Schweineohren and Berliner."
+    },
+    {
+      "when": "Autumn",
+      "title": "Schietwetter",
+      "text": "Rain, six degrees, wind from the Elbe. Perfect Franzbrötchen weather."
+    },
+    {
+      "when": "Advent",
+      "title": "Stollen & spice",
+      "text": "Christstollen, Pfeffernüsse and the one tray we never explain."
+    }
+  ],
+  "anatomy": [
+    {
+      "title": "The layers",
+      "text": "Butter folded into yeast dough again and again, until a roll holds dozens of them."
+    },
+    {
+      "title": "The press",
+      "text": "Rolled up, then squashed flat with a rolling pin through the middle. That is what makes it curl."
+    },
+    {
+      "title": "The cinnamon",
+      "text": "Sugar and cinnamon between every layer, caramelising in the oven."
+    },
+    {
+      "title": "The edge",
+      "text": "The outer curl turns crisp and dark, the heart stays sticky. People argue which part to eat first."
+    }
+  ]
+}
