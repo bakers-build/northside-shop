@@ -1,18 +1,18 @@
 # Northside shop
 
-A small demo website for the fictional Northside Bakery, built with React and Vite. It is the
+A small demo website for the fictional Northside Bakery, built with [Astro](https://astro.build/). It is the
 example project of the bakers.build introduction video. Everything in it is demo data.
 
 ## Run
 
 ```sh
 npm install
-npm run dev     # the site, on the port Vite prints
+npm run dev     # the site, on the port Astro prints
 npm test        # the tests
 npm run build   # the production build in dist/
 ```
 
-The shop's data is `src/shop.json`. It has no opening hours: adding them is the demo task.
+The shop's data is `src/data/shop.json`. The site is one page; it has no contact page and no opening hours: building them is the demo task.
 
 ## Set up for a recording
 

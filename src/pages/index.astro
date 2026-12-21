@@ -1,0 +1,134 @@
+---
+import Base from '../layouts/Base.astro'
+import Logo from '../components/Logo.astro'
+import Franz from '../components/Franz.astro'
+import shop from '../data/shop.json'
+
+const euro = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'EUR' })
+const cursors = [
+  { who: 'Anke · shaping', cls: 'c1', color: 'var(--rose)' },
+  { who: 'Dieter · first in line', cls: 'c2', color: 'var(--sprout)' },
+  { who: 'Mara · looking into the oven', cls: 'c3', color: 'var(--butter)' },
+]
+---
+
+<Base>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="mono kicker">Hamburg classics · baking since {shop.since}</p>
+        <h1>Fresh bread,<br />every morning.</h1>
+        <p class="lead">
+          Slow dough, local flour and an oven we like to look into. Before the street is up, the prep is done.
+        </p>
+        <div class="cta">
+          <a class="btn ink" href="#bakes">See today's bakes</a>
+          <a class="btn paper" href="#method">How we bake</a>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-hidden="true">
+        <Logo size={330} face />
+        {
+          cursors.map((c) => (
+            <span class={`cursor ${c.cls}`}>
+              <svg viewBox="0 0 16 22" width="18" height="24"><path d="M1.5 1.5v16l4.2-4 3 7 3-1.3-3-6.6h5.6z" fill={c.color} stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" /></svg>
+              <em style={`background:${c.color}`}>{c.who}</em>
+            </span>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="facts wrap" aria-label="Facts">
+      <p><b>36 h</b><span class="mono">slow dough</span></p>
+      <p><b>2 a.m.</b><span class="mono">ovens fire</span></p>
+      <p><b>20 min</b><span class="mono">from mill to bowl</span></p>
+      <p><b>1</b><span class="mono">baker looks into every oven</span></p>
+    </section>
+
+    <section id="method" class="section wrap">
+      <p class="mono kicker">How a loaf gets to the counter</p>
+      <h2>Your bread, in view.</h2>
+      <ol class="steps">
+        {
+          shop.steps.map((s, i) => (
+            <li style={`--i:${i}`}>
+              <span class="mono n">{s.n}</span>
+              <h3>{s.title}</h3>
+              <p class="who">{s.who}</p>
+              <p>{s.text}</p>
+              {i === 3 && <span class="mono chip">human</span>}
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section id="franz" class="section wrap">
+      <p class="mono kicker">Hamburg, in one roll</p>
+      <h2>Anatomy of a Franzbrötchen.</h2>
+      <div class="anatomy">
+        <div class="anatomy-art" aria-hidden="true"><Franz size={340} /></div>
+        <ul class="anatomy-list">
+          {
+            shop.anatomy.map((a, i) => (
+              <li>
+                <span class="mono n">0{i + 1}</span>
+                <div><h3>{a.title}</h3><p>{a.text}</p></div>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section id="bakes" class="section wrap">
+      <p class="mono kicker">Baked this morning. When it is gone, it is gone.</p>
+      <h2>On the counter today.</h2>
+      {
+        shop.cats.map((c) => (
+          <div class="cat">
+            <h3 class="cat-title">{c.title} <span class="mono">{c.en}</span></h3>
+            <ul class="cards">
+              {shop.products.filter((p) => p.cat === c.id).map((p) => (
+                <li class={`card tone-${p.tone}`}>
+                  <div class="card-top"><span class="mono tag">{p.tag}</span><span class="price">{euro.format(p.price)}</span></div>
+                  <h3>{p.name}</h3>
+                  <p class="mono en">{p.en}</p>
+                  <p>{p.note}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </section>
+
+    <section id="year" class="section wrap">
+      <p class="mono kicker">Baking by the Hamburg calendar</p>
+      <h2>A year of Hamburg baking.</h2>
+      <ol class="year">
+        {
+          shop.year.map((y) => (
+            <li>
+              <span class="mono when">{y.when}</span>
+              <h3>{y.title}</h3>
+              <p>{y.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section id="story" class="story">
+      <div class="wrap story-in">
+        <Logo size={92} face />
+        <blockquote>
+          <p>We never wanted to be the biggest bakery in town. Just the one whose door you can smell from the corner.</p>
+          <footer class="mono">The Northside bakers</footer>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+</Base>
